@@ -1,25 +1,25 @@
 class AtmanCli < Formula
   desc "atman command-line interface — AI coding agent runtime with a Turing-complete .at flow DSL"
   homepage "https://atman.run"
-  version "1.21.0"
+  version "1.22.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.21.0/atman-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "19eadb54128b1f2778dba547e790e0c86787ba863612efd367c3b4b6d072a9b8"
+      url "https://github.com/W-Mai/atman/releases/download/v1.22.0/atman-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "382dc2c61ccd992851c604ebdf1545963ff69a703ed64c5df3bc3139ff73b74d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.21.0/atman-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "8cd5a10545a1360027717e95a0a0530088a5dbb0a5a68f8a17b6bd8d7e067e24"
+      url "https://github.com/W-Mai/atman/releases/download/v1.22.0/atman-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "86a21b68272a40ccf4ffcaa1ce263ee12499f7f01185a080c9f6314e433e84ef"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.21.0/atman-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cde151dd6a7b8b72420963c965f20e90046b168f043adef17d8e546b09b7fe9d"
+      url "https://github.com/W-Mai/atman/releases/download/v1.22.0/atman-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b009e5f28d4b509ebd67ed1ff14070fb00610d39ea5debca6f3e3c186de6eccd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.21.0/atman-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b4430e9ef38d18974666a5c3f24a0daa009b093093a6b8fcdfa18aaeba38cc9d"
+      url "https://github.com/W-Mai/atman/releases/download/v1.22.0/atman-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "89ead7b0220111fcae9347405b29b69b2fc4ec55bb087acb8b8fd35d243a61b7"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
@@ -30,6 +30,7 @@ class AtmanCli < Formula
     "aarch64-unknown-linux-musl-dynamic": {},
     "aarch64-unknown-linux-musl-static":  {},
     "x86_64-apple-darwin":                {},
+    "x86_64-pc-windows-gnu":              {},
     "x86_64-unknown-linux-gnu":           {},
     "x86_64-unknown-linux-musl-dynamic":  {},
     "x86_64-unknown-linux-musl-static":   {},
