@@ -1,25 +1,25 @@
 class AtmanCli < Formula
   desc "atman command-line interface — AI coding agent runtime with a Turing-complete .at flow DSL"
   homepage "https://atman.run"
-  version "1.23.0"
+  version "1.24.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.23.0/atman-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "9dc43dc29d09cdbb02ee67f29218256bb9360a8c538c9f90372c6bfe6c1386b3"
+      url "https://github.com/W-Mai/atman/releases/download/v1.24.0/atman-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "1374df3a6d617f4fe16717f616384749d92725c04430a970be856e0cdb112ef7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.23.0/atman-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "25de5c3c4464c445b05a1c37a4335c50f70955f94d31aec6ba812e0f00b8f1ee"
+      url "https://github.com/W-Mai/atman/releases/download/v1.24.0/atman-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "0dbfe1ac6ba07e3564f49f2d1a4daeb7e0980544e818d453b9df393ead1b8d53"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.23.0/atman-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f5f052e025405fa390f29747ba7d527522f3b663f1c329bf18272d72f3577095"
+      url "https://github.com/W-Mai/atman/releases/download/v1.24.0/atman-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7cc80ecbc71c81c26639a3b4eee44b109ca3397e8e042631f978851934bc3abd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.23.0/atman-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "39fa6516d71efd2f657f34a435d8de6e52f88262f0d4c4e6bd37e14d37fb5925"
+      url "https://github.com/W-Mai/atman/releases/download/v1.24.0/atman-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "72c9775f8f7bae6695414e5d341ed126941fac7f848b638396e3653c0c7008db"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
