@@ -1,25 +1,25 @@
 class AtmanDaemon < Formula
   desc "atman headless daemon — Unix socket + HTTP SSE server for the atman AI coding agent"
   homepage "https://atman.run"
-  version "1.25.1"
+  version "1.26.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.25.1/atman-daemon-aarch64-apple-darwin.tar.xz"
-      sha256 "9cf37781000eb726ac74bde4b94245452b2087a5186f5ba1123270c832feda1c"
+      url "https://github.com/W-Mai/atman/releases/download/v1.26.0/atman-daemon-aarch64-apple-darwin.tar.xz"
+      sha256 "613fdac2b4a38cf2c447bebc5444d97e5ff77855c3184409f24847fc3bb9a5a2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.25.1/atman-daemon-x86_64-apple-darwin.tar.xz"
-      sha256 "08181a87569a501dfeb75bf5d956d67cda37166d74824a2ebcc94f8bcd174d3d"
+      url "https://github.com/W-Mai/atman/releases/download/v1.26.0/atman-daemon-x86_64-apple-darwin.tar.xz"
+      sha256 "2516638d40e4a2c3b3609687239e32a5a751fb11a7079be4648cf94f078c4b2b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/atman/releases/download/v1.25.1/atman-daemon-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e66602383a76deaa8cbdffafabf87fb731f3f84c6628f8ac2802c752104ae88e"
+      url "https://github.com/W-Mai/atman/releases/download/v1.26.0/atman-daemon-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ae4bf0bae4bf51de07e93c120ae0d9f5d75581439092427129463825ef732b5e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/atman/releases/download/v1.25.1/atman-daemon-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a9ec20b99a56b7114bdc43da2d8813c1764e5ce5979058b4c80fbcbe92a258de"
+      url "https://github.com/W-Mai/atman/releases/download/v1.26.0/atman-daemon-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "adc817c10274fc55c4861d264f3c28dee674e1d18790a9f1e09f990b31dd7c2b"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
