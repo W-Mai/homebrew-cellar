@@ -1,25 +1,25 @@
 class IcuTool < Formula
   desc "Image Converter Ultra"
   homepage "https://i.to01.icu/"
-  version "0.11.1"
+  version "0.12.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-aarch64-apple-darwin.tar.xz"
-      sha256 "397106d314fee020821bc25a3cf594007ee769b5776cf13d9761c865fe921202"
+      url "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-aarch64-apple-darwin.tar.xz"
+      sha256 "68c7467745afd5af740c17f866d0a3cd3942846ee6fbf54a6f1dfee7c24f286d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-x86_64-apple-darwin.tar.xz"
-      sha256 "93fed3ade0f7248f84cc79179341ba7cfa13a57ccad221cf4b93dfec095f0f18"
+      url "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-x86_64-apple-darwin.tar.xz"
+      sha256 "2a86bdaac62973e081b59d4ec0f56fcc417821434dc6c289985d9c1964955493"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7909bbdd03f24d0d5326a1c685d119d624a97cef667d311c4c4c28519ac0587b"
+      url "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f9d8f84fca984d2d4a11a7fa94595886faf1a4e1177bf8a1fdcfe7aad04907fa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/icu/releases/download/v0.11.1/icu_tool-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "304b462259ed303e262c46f53fd6ea350ec848e576af1644c7ae5eb14de919b6"
+      url "https://github.com/W-Mai/icu/releases/download/v0.12.0/icu_tool-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4063d0f8168e567f89f80554546f1654a40ee1fc63addf28aed9b8d9c044d50d"
     end
   end
   license "MIT"
