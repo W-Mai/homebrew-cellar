@@ -1,25 +1,25 @@
 class Mircc < Formula
   desc "Dual-mode Rust subset compiler, bundler, and typed binding generator for mirui MRVM/.mirx modules"
   homepage "https://mirui.rs"
-  version "0.65.0"
+  version "0.66.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/mirui/releases/download/v0.65.0/mircc-aarch64-apple-darwin.tar.xz"
-      sha256 "139b5ad860f80e866c60e8013874ba4fadd8967226ae4e789f39cb3fc1740f64"
+      url "https://github.com/W-Mai/mirui/releases/download/v0.66.0/mircc-aarch64-apple-darwin.tar.xz"
+      sha256 "6c661ea4595d1f08ef44eb1d83761f2c845e8504ff62d683f0b80ba439280b5d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/mirui/releases/download/v0.65.0/mircc-x86_64-apple-darwin.tar.xz"
-      sha256 "79bf87e205648143b1cc4f0c57b80dd290bd4d097ec9f6a3f5bd4b0c9ae866da"
+      url "https://github.com/W-Mai/mirui/releases/download/v0.66.0/mircc-x86_64-apple-darwin.tar.xz"
+      sha256 "c5519343b639054987adb63708a6fd38d38cbcf738c9b3f2c4b0ac5a907eeb12"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/W-Mai/mirui/releases/download/v0.65.0/mircc-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "16f78da2b952ae677e481411e1d2d8bff756ec30e8a1da4f352fe6ff717e01ff"
+      url "https://github.com/W-Mai/mirui/releases/download/v0.66.0/mircc-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5f5c2cbbd819abd917566bd7f0fe2831b0a27458998db9022840c154768b6a44"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/W-Mai/mirui/releases/download/v0.65.0/mircc-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "60053368bb4ef05fb9508a95c9a7c079452efd9b85c6e4599550e2a2d3d6e743"
+      url "https://github.com/W-Mai/mirui/releases/download/v0.66.0/mircc-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "780505ec0e2450d15bfda867366bcb40bb00bc25085ffd0badbc7d821065b063"
     end
   end
   license "MIT"
